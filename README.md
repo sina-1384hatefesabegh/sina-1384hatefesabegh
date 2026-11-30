@@ -125,7 +125,7 @@ I love building practical tools: offline voice assistants, speech-to-text system
 <div align="center">
 
 # سجاد آذرمنش
-**[my cv click here](https://drive.google.com/file/d/1XG6o2p793NbFSTVbLOoFvZk5MMFs53Nx/view?usp=drivesdk)** 
+**[رزومه من، کلیک کنید](https://drive.google.com/file/d/1XG6o2p793NbFSTVbLOoFvZk5MMFs53Nx/view?usp=drivesdk)** 
 
 ### برنامه‌نویس دسکتاپ ویندوز | متخصص پایتون و PyQt | اندروید (کاتلین) | سازنده ابزارهای هوش مصنوعی
 
