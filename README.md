@@ -1,6 +1,8 @@
 <div align="center">
 
 # Sajjad Azarmanesh
+# [![my cv click here].(https://drive.google.com/file/d/1XG6o2p793NbFSTVbLOoFvZk5MMFs53Nx/view?usp=drivesdk)]
+
 ### Windows Desktop Developer | Python & PyQt Specialist | Android (Kotlin) | AI Tools Builder
 
 [![Website](https://img.shields.io/badge/Website-azarmeta.com-blue?style=for-the-badge&logo=google-chrome)](https://azarmeta.com)
